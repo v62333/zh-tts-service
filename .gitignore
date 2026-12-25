@@ -1,0 +1,15 @@
+.venv
+.venv-mlx
+model
+model_base
+__pycache__/
+.pytest_cache/
+gate_runs/
+audio/*
+!audio/final/
+state.json*
+approved.json
+*.log
+drill_*.json
+.DS_Store
+.playwright-mcp/

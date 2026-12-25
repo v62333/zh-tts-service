@@ -1,0 +1,14 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  logic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      # 只測不需要模型的規則；速度與念對要在目標 Mac 上用 gate.py 判定
+      - run: pip install pytest numpy opencc-python-reimplemented==0.1.7 pypinyin==0.56.0
+      - run: python -m pytest -q tests

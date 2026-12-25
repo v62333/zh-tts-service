@@ -1,0 +1,121 @@
+[
+ {
+  "version": "bad-crash",
+  "seconds": 42.3,
+  "sent": 9,
+  "canary_requests": 5,
+  "bad_requests": 1,
+  "bad_heard": 0,
+  "silent": 0,
+  "stable": "v1-4bit",
+  "canary": null,
+  "event": "⛔ bad-crash 已自動退回：當掉或沒有回應（共接了 5 個請求）",
+  "rows": [
+   {
+    "status": "ok",
+    "first": 0.5147438340354711,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.499680417124182,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5473273328971118,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5101272920146585,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "error",
+    "first": null,
+    "gaps": 0,
+    "err": null,
+    "heard_by_user": false
+   }
+  ]
+ },
+ {
+  "version": "bad-slow",
+  "seconds": 30.3,
+  "sent": 3,
+  "canary_requests": 2,
+  "bad_requests": 2,
+  "bad_heard": 2,
+  "silent": 0,
+  "stable": "v1-4bit",
+  "canary": null,
+  "event": "⛔ bad-slow 已自動退回：太慢（開口慢或播放中斷）（共接了 2 個請求）",
+  "rows": [
+   {
+    "status": "ok",
+    "first": 0.8034988751169294,
+    "gaps": 20,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.8260710418689996,
+    "gaps": 28,
+    "err": null,
+    "heard_by_user": true
+   }
+  ]
+ },
+ {
+  "version": "bad-misread",
+  "seconds": 56.6,
+  "sent": 8,
+  "canary_requests": 4,
+  "bad_requests": 1,
+  "bad_heard": 1,
+  "silent": 0,
+  "stable": "v1-4bit",
+  "canary": null,
+  "event": "⛔ bad-misread 已自動退回：念錯太多（共接了 4 個請求）",
+  "rows": [
+   {
+    "status": "ok",
+    "first": 0.5328294578939676,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5762970407959074,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5090280829463154,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5781097081489861,
+    "gaps": 0,
+    "err": 8,
+    "heard_by_user": true
+   }
+  ]
+ }
+]

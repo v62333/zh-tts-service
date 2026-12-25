@@ -1,0 +1,8 @@
+{
+ "v1-4bit":      {"cfg": {"talker": 4, "code_predictor": 4}, "note": "正式版"},
+ "v2-mixed":     {"cfg": {"talker": 4, "code_predictor": 3}, "note": "正常的候選版：細節模型 3 位元"},
+ "v2-8bit":      {"cfg": {"talker": 8, "code_predictor": 8}, "note": "能用但比正式版慢的候選版"},
+ "bad-misread":  {"cfg": {"talker": 3, "code_predictor": 4}, "note": "故意做壞：主模型 3 位元，會念錯"},
+ "bad-slow":     {"cfg": {"talker": 4, "code_predictor": 4}, "fault": {"slow_s": 0.3}, "note": "故意做壞：每段多等 0.3 秒"},
+ "bad-crash":    {"cfg": {"talker": 4, "code_predictor": 4}, "fault": {"crash_at": 5}, "note": "故意做壞：第 5 個請求時當掉"}
+}

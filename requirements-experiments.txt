@@ -1,0 +1,7 @@
+# 只有重跑 experiments/ 才需要；裝進 .venv（逐層敏感度另需在 .venv-mlx 裝 librosa）
+qwen-tts==0.1.1
+transformers==4.57.3
+torch==2.16.0
+torchaudio==2.11.1
+librosa==1.0.1
+soundfile==0.14.0

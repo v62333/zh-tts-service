@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>地端中文語音</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.6 -apple-system,"PingFang TC",sans-serif;max-width:860px;margin:0 auto;padding:28px 20px 80px}h1{font-size:26px;margin:0 0 16px}h2{font-size:19px;margin:36px 0 8px}
+textarea{box-sizing:border-box;width:100%;height:110px;font:inherit;padding:10px;border:1px solid #8888;border-radius:6px}.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+button,select{box-sizing:border-box;max-width:100%;font:inherit;padding:8px 14px;border:1px solid #1769aa;border-radius:6px;background:none;color:inherit}button{cursor:pointer}button.p{background:#1769aa;color:#fff}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #f90}
+ol{padding:0;list-style:none}li{border-bottom:1px solid #8884;padding:6px 0}small{opacity:.75}</style>
+<h1>地端中文語音</h1><label for="t">要念的文字（最多 300 字）</label><textarea id="t" maxlength="300">您好，這裡是客服中心，很高興為您服務。您的帳單金額是 NT$1,250，繳費期限到這個月底。如果有問題，請撥打 0800-123-456。</textarea>
+<div class="r"><button class="p" id="go">播放</button><button id="stop" disabled>停止</button><span id="m" role="status"></span></div>
+<h2>換版</h2><div id="st"></div><div class="r"><select id="v" aria-label="新版本"></select><label><input type="checkbox" id="sk"> 跳過守門員（只為示範退回）</label><button id="c">讓新版接一半的請求</button></div><span id="cm" role="status"></span>
+<h2>事件</h2><ol id="ev"></ol>
+<script>const $=i=>document.getElementById(i);let ctx,ab,src=[];
+function halt(){ab&&ab.abort();src.forEach(s=>{try{s.stop()}catch{}});src=[];$("go").disabled=false;$("stop").disabled=true}
+$("stop").onclick=()=>{halt();$("m").textContent="已停止"};
+$("go").onclick=async()=>{halt();$("go").disabled=true;$("stop").disabled=false;$("m").textContent="生成中";ctx??=new AudioContext();await ctx.resume();ab=new AbortController();const me=ab,t0=performance.now();let at=0,gaps=0,odd=new Uint8Array(0),first=0,q=[],have=0;
+const put=f=>{const b=ctx.createBuffer(1,f.length,24000);b.copyToChannel(f,0);const s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);if(at<ctx.currentTime){if(at)gaps++;at=ctx.currentTime+.02}s.start(at);at+=b.duration;src.push(s)};
+const flush=()=>{if(!first&&q.length){first=(performance.now()-t0)/1000+.02;$("m").textContent=`${first.toFixed(2)} 秒開始出聲`}q.forEach(put);q=[]};
+try{const r=await fetch("/tts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:$("t").value}),signal:me.signal});if(!r.ok)throw 0;const d=r.body.getReader();
+for(;;){const{done,value}=await d.read();if(done)break;const u=new Uint8Array(odd.length+value.length);u.set(odd);u.set(value,odd.length);const n=u.length>>1;odd=u.slice(n*2);if(!n)continue;const i=new Int16Array(u.buffer,0,n),f=Float32Array.from(i,x=>x/32768);q.push(f);have+=n/24000;if(first||have>=.3)flush()}
+flush();if(!first)throw 0;$("m").textContent=`${first.toFixed(2)} 秒開始出聲，播放中斷 ${gaps} 次`;setTimeout(()=>{if(ab===me){$("go").disabled=false;$("stop").disabled=true}},Math.max(0,(at-ctx.currentTime)*1000))}catch(e){if(me.signal.aborted)return;halt();$("m").textContent="沒有產生聲音，請再試一次"}load()};
+$("c").onclick=async()=>{$("c").disabled=true;$("cm").textContent="啟動新版中，約 10 秒";const r=await fetch("/canary",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({version:$("v").value,share:.5,skip_gate:$("sk").checked})});$("cm").textContent=r.ok?"新版已開始接請求":(await r.json()).detail;$("c").disabled=false;load()};
+async function load(){try{const s=await(await fetch("/state")).json();$("st").textContent=`正式版：${s.stable}　觀察中的新版：${s.canary||"無"}`;if(!$("v").options.length)for(const[k,n]of Object.entries(s.versions))if(k!==s.stable)$("v").add(new Option(`${k}（${n}）`,k));$("ev").replaceChildren(...s.events.reverse().map(e=>{const l=document.createElement("li"),t=document.createElement("small");t.textContent=e.t+"　";l.append(t,e.msg);return l}))}catch{$("st").textContent="服務沒有回應"}}load();setInterval(load,3000)</script></html>
