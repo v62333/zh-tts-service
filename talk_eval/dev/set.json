@@ -1,0 +1,618 @@
+[
+ {
+  "id": "Meijia_p0_full",
+  "done": true,
+  "text": "我的電話是零九一二三四五，六七八九零一",
+  "voice": "Meijia",
+  "sec": 4.23
+ },
+ {
+  "id": "Meijia_p0_part",
+  "done": false,
+  "text": "我的電話是零九一二三四五",
+  "voice": "Meijia",
+  "sec": 2.61
+ },
+ {
+  "id": "Meijia_p1_full",
+  "done": true,
+  "text": "我想要改一下地址，改成台北市信義路五段",
+  "voice": "Meijia",
+  "sec": 4.36
+ },
+ {
+  "id": "Meijia_p1_part",
+  "done": false,
+  "text": "我想要改一下地址",
+  "voice": "Meijia",
+  "sec": 1.73
+ },
+ {
+  "id": "Meijia_p2_full",
+  "done": true,
+  "text": "我上個禮拜買的那個東西，到現在都還沒有收到",
+  "voice": "Meijia",
+  "sec": 4.37
+ },
+ {
+  "id": "Meijia_p2_part",
+  "done": false,
+  "text": "我上個禮拜買的那個東西",
+  "voice": "Meijia",
+  "sec": 2.18
+ },
+ {
+  "id": "Meijia_p3_full",
+  "done": true,
+  "text": "如果我現在取消的話，會不會被扣錢",
+  "voice": "Meijia",
+  "sec": 3.63
+ },
+ {
+  "id": "Meijia_p3_part",
+  "done": false,
+  "text": "如果我現在取消的話",
+  "voice": "Meijia",
+  "sec": 1.91
+ },
+ {
+  "id": "Meijia_p4_full",
+  "done": true,
+  "text": "因為我最近比較忙，所以想改到下個月",
+  "voice": "Meijia",
+  "sec": 3.83
+ },
+ {
+  "id": "Meijia_p4_part",
+  "done": false,
+  "text": "因為我最近比較忙",
+  "voice": "Meijia",
+  "sec": 1.8
+ },
+ {
+  "id": "Meijia_p5_full",
+  "done": true,
+  "text": "我想問一下那個，你們幾點關門",
+  "voice": "Meijia",
+  "sec": 2.95
+ },
+ {
+  "id": "Meijia_p5_part",
+  "done": false,
+  "text": "我想問一下那個",
+  "voice": "Meijia",
+  "sec": 1.42
+ },
+ {
+  "id": "Meijia_p6_full",
+  "done": true,
+  "text": "就是我前天有打過電話，可是沒有人接",
+  "voice": "Meijia",
+  "sec": 3.87
+ },
+ {
+  "id": "Meijia_p6_part",
+  "done": false,
+  "text": "就是我前天有打過電話",
+  "voice": "Meijia",
+  "sec": 2.36
+ },
+ {
+  "id": "Meijia_p7_full",
+  "done": true,
+  "text": "我的訂單編號是五八三，二一零七",
+  "voice": "Meijia",
+  "sec": 3.39
+ },
+ {
+  "id": "Meijia_p7_part",
+  "done": false,
+  "text": "我的訂單編號是五八三",
+  "voice": "Meijia",
+  "sec": 2.17
+ },
+ {
+  "id": "Meijia_p8_full",
+  "done": true,
+  "text": "我要兩杯咖啡，還有一個三明治",
+  "voice": "Meijia",
+  "sec": 3.05
+ },
+ {
+  "id": "Meijia_p8_part",
+  "done": false,
+  "text": "我要兩杯咖啡",
+  "voice": "Meijia",
+  "sec": 1.37
+ },
+ {
+  "id": "Meijia_p9_full",
+  "done": true,
+  "text": "雖然你們說會退款，但是我還沒收到",
+  "voice": "Meijia",
+  "sec": 3.63
+ },
+ {
+  "id": "Meijia_p9_part",
+  "done": false,
+  "text": "雖然你們說會退款",
+  "voice": "Meijia",
+  "sec": 1.88
+ },
+ {
+  "id": "Meijia_p10_full",
+  "done": true,
+  "text": "我住在新北市板橋區，文化路一段",
+  "voice": "Meijia",
+  "sec": 3.48
+ },
+ {
+  "id": "Meijia_p10_part",
+  "done": false,
+  "text": "我住在新北市板橋區",
+  "voice": "Meijia",
+  "sec": 2.09
+ },
+ {
+  "id": "Meijia_p11_full",
+  "done": true,
+  "text": "然後我想再確認，這個有沒有保固",
+  "voice": "Meijia",
+  "sec": 3.18
+ },
+ {
+  "id": "Meijia_p11_part",
+  "done": false,
+  "text": "然後我想再確認",
+  "voice": "Meijia",
+  "sec": 1.64
+ },
+ {
+  "id": "Meijia_p12_full",
+  "done": true,
+  "text": "除了信用卡以外，還可以怎麼付款",
+  "voice": "Meijia",
+  "sec": 3.23
+ },
+ {
+  "id": "Meijia_p12_part",
+  "done": false,
+  "text": "除了信用卡以外",
+  "voice": "Meijia",
+  "sec": 1.47
+ },
+ {
+  "id": "Meijia_p13_full",
+  "done": true,
+  "text": "我本來是想說，看能不能換一個顏色",
+  "voice": "Meijia",
+  "sec": 3.42
+ },
+ {
+  "id": "Meijia_p13_part",
+  "done": false,
+  "text": "我本來是想說",
+  "voice": "Meijia",
+  "sec": 1.36
+ },
+ {
+  "id": "Meijia_p14_full",
+  "done": true,
+  "text": "我的生日是七十八年，六月十二號",
+  "voice": "Meijia",
+  "sec": 3.25
+ },
+ {
+  "id": "Meijia_p14_part",
+  "done": false,
+  "text": "我的生日是七十八年",
+  "voice": "Meijia",
+  "sec": 1.93
+ },
+ {
+  "id": "Meijia_p15_full",
+  "done": true,
+  "text": "你剛剛說的那個方案，一個月多少錢",
+  "voice": "Meijia",
+  "sec": 3.43
+ },
+ {
+  "id": "Meijia_p15_part",
+  "done": false,
+  "text": "你剛剛說的那個方案",
+  "voice": "Meijia",
+  "sec": 1.85
+ },
+ {
+  "id": "Meijia_s0",
+  "done": true,
+  "text": "好",
+  "voice": "Meijia",
+  "sec": 0.35
+ },
+ {
+  "id": "Meijia_s1",
+  "done": true,
+  "text": "對",
+  "voice": "Meijia",
+  "sec": 0.29
+ },
+ {
+  "id": "Meijia_s2",
+  "done": true,
+  "text": "不用了謝謝",
+  "voice": "Meijia",
+  "sec": 0.98
+ },
+ {
+  "id": "Meijia_s3",
+  "done": true,
+  "text": "可以",
+  "voice": "Meijia",
+  "sec": 0.49
+ },
+ {
+  "id": "Meijia_s4",
+  "done": true,
+  "text": "我想查帳單",
+  "voice": "Meijia",
+  "sec": 1.26
+ },
+ {
+  "id": "Meijia_s5",
+  "done": true,
+  "text": "請幫我轉接客服",
+  "voice": "Meijia",
+  "sec": 1.65
+ },
+ {
+  "id": "Meijia_s6",
+  "done": true,
+  "text": "現在幾點了",
+  "voice": "Meijia",
+  "sec": 1.07
+ },
+ {
+  "id": "Meijia_s7",
+  "done": true,
+  "text": "你好",
+  "voice": "Meijia",
+  "sec": 0.52
+ },
+ {
+  "id": "Meijia_s8",
+  "done": true,
+  "text": "多少錢",
+  "voice": "Meijia",
+  "sec": 0.85
+ },
+ {
+  "id": "Meijia_s9",
+  "done": true,
+  "text": "我聽不懂",
+  "voice": "Meijia",
+  "sec": 0.83
+ },
+ {
+  "id": "Meijia_s10",
+  "done": true,
+  "text": "再說一次",
+  "voice": "Meijia",
+  "sec": 1.04
+ },
+ {
+  "id": "Meijia_s11",
+  "done": true,
+  "text": "沒有其他問題了",
+  "voice": "Meijia",
+  "sec": 1.4
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p0_full",
+  "done": true,
+  "text": "我的電話是零九一二三四五，六七八九零一",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.49
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p0_part",
+  "done": false,
+  "text": "我的電話是零九一二三四五",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.11
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p1_full",
+  "done": true,
+  "text": "我想要改一下地址，改成台北市信義路五段",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.51
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p1_part",
+  "done": false,
+  "text": "我想要改一下地址",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.46
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p2_full",
+  "done": true,
+  "text": "我上個禮拜買的那個東西，到現在都還沒有收到",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.62
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p2_part",
+  "done": false,
+  "text": "我上個禮拜買的那個東西",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.73
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p3_full",
+  "done": true,
+  "text": "如果我現在取消的話，會不會被扣錢",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.11
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p3_part",
+  "done": false,
+  "text": "如果我現在取消的話",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.62
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p4_full",
+  "done": true,
+  "text": "因為我最近比較忙，所以想改到下個月",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.12
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p4_part",
+  "done": false,
+  "text": "因為我最近比較忙",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.35
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p5_full",
+  "done": true,
+  "text": "我想問一下那個，你們幾點關門",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.71
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p5_part",
+  "done": false,
+  "text": "我想問一下那個",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.19
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p6_full",
+  "done": true,
+  "text": "就是我前天有打過電話，可是沒有人接",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.2
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p6_part",
+  "done": false,
+  "text": "就是我前天有打過電話",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.87
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p7_full",
+  "done": true,
+  "text": "我的訂單編號是五八三，二一零七",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.79
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p7_part",
+  "done": false,
+  "text": "我的訂單編號是五八三",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.76
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p8_full",
+  "done": true,
+  "text": "我要兩杯咖啡，還有一個三明治",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.73
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p8_part",
+  "done": false,
+  "text": "我要兩杯咖啡",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.18
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p9_full",
+  "done": true,
+  "text": "雖然你們說會退款，但是我還沒收到",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.01
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p9_part",
+  "done": false,
+  "text": "雖然你們說會退款",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.55
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p10_full",
+  "done": true,
+  "text": "我住在新北市板橋區，文化路一段",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.98
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p10_part",
+  "done": false,
+  "text": "我住在新北市板橋區",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.8
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p11_full",
+  "done": true,
+  "text": "然後我想再確認，這個有沒有保固",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.68
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p11_part",
+  "done": false,
+  "text": "然後我想再確認",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.28
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p12_full",
+  "done": true,
+  "text": "除了信用卡以外，還可以怎麼付款",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.86
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p12_part",
+  "done": false,
+  "text": "除了信用卡以外",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.27
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p13_full",
+  "done": true,
+  "text": "我本來是想說，看能不能換一個顏色",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 3.16
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p13_part",
+  "done": false,
+  "text": "我本來是想說",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.12
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p14_full",
+  "done": true,
+  "text": "我的生日是七十八年，六月十二號",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.69
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p14_part",
+  "done": false,
+  "text": "我的生日是七十八年",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.53
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p15_full",
+  "done": true,
+  "text": "你剛剛說的那個方案，一個月多少錢",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 2.84
+ },
+ {
+  "id": "Sandy (中文（台灣）)_p15_part",
+  "done": false,
+  "text": "你剛剛說的那個方案",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.49
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s0",
+  "done": true,
+  "text": "好",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.36
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s1",
+  "done": true,
+  "text": "對",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.27
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s2",
+  "done": true,
+  "text": "不用了謝謝",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.82
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s3",
+  "done": true,
+  "text": "可以",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.37
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s4",
+  "done": true,
+  "text": "我想查帳單",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.97
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s5",
+  "done": true,
+  "text": "請幫我轉接客服",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.53
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s6",
+  "done": true,
+  "text": "現在幾點了",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.04
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s7",
+  "done": true,
+  "text": "你好",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.44
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s8",
+  "done": true,
+  "text": "多少錢",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.61
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s9",
+  "done": true,
+  "text": "我聽不懂",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.76
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s10",
+  "done": true,
+  "text": "再說一次",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 0.73
+ },
+ {
+  "id": "Sandy (中文（台灣）)_s11",
+  "done": true,
+  "text": "沒有其他問題了",
+  "voice": "Sandy (中文（台灣）)",
+  "sec": 1.27
+ }
+]

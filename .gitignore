@@ -13,3 +13,6 @@ approved.json
 drill_*.json
 .DS_Store
 .playwright-mcp/
+models/
+talk_eval/*/wav/
+talk_eval/*/tmp.wav

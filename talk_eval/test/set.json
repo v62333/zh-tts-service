@@ -1,0 +1,730 @@
+[
+ {
+  "id": "Reed (中文（台灣）)_p0_full",
+  "done": true,
+  "text": "我的手機是零九三六二二，八五一七四",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.87
+ },
+ {
+  "id": "Reed (中文（台灣）)_p0_part",
+  "done": false,
+  "text": "我的手機是零九三六二二",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.78
+ },
+ {
+  "id": "Reed (中文（台灣）)_p1_full",
+  "done": true,
+  "text": "我想要預約，下禮拜三的下午",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.42
+ },
+ {
+  "id": "Reed (中文（台灣）)_p1_part",
+  "done": false,
+  "text": "我想要預約",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.83
+ },
+ {
+  "id": "Reed (中文（台灣）)_p2_full",
+  "done": true,
+  "text": "上次來修冷氣的師傅，好像有東西忘記帶走",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 3.5
+ },
+ {
+  "id": "Reed (中文（台灣）)_p2_part",
+  "done": false,
+  "text": "上次來修冷氣的師傅",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.63
+ },
+ {
+  "id": "Reed (中文（台灣）)_p3_full",
+  "done": true,
+  "text": "要是颱風來的話，你們還會營業嗎",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.69
+ },
+ {
+  "id": "Reed (中文（台灣）)_p3_part",
+  "done": false,
+  "text": "要是颱風來的話",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.25
+ },
+ {
+  "id": "Reed (中文（台灣）)_p4_full",
+  "done": true,
+  "text": "由於我人在國外，所以沒辦法親自去辦",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 3.14
+ },
+ {
+  "id": "Reed (中文（台灣）)_p4_part",
+  "done": false,
+  "text": "由於我人在國外",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.08
+ },
+ {
+  "id": "Reed (中文（台灣）)_p5_full",
+  "done": true,
+  "text": "我要找一位，姓林的專員",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.25
+ },
+ {
+  "id": "Reed (中文（台灣）)_p5_part",
+  "done": false,
+  "text": "我要找一位",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.84
+ },
+ {
+  "id": "Reed (中文（台灣）)_p6_full",
+  "done": true,
+  "text": "因為我爸爸住院，這個月可能沒辦法繳費",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 3.09
+ },
+ {
+  "id": "Reed (中文（台灣）)_p6_part",
+  "done": false,
+  "text": "因為我爸爸住院",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.08
+ },
+ {
+  "id": "Reed (中文（台灣）)_p7_full",
+  "done": true,
+  "text": "我的會員編號是三九，六六二",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.55
+ },
+ {
+  "id": "Reed (中文（台灣）)_p7_part",
+  "done": false,
+  "text": "我的會員編號是三九",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.76
+ },
+ {
+  "id": "Reed (中文（台灣）)_p8_full",
+  "done": true,
+  "text": "我想買一台洗衣機，然後還要一台冰箱",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 3.21
+ },
+ {
+  "id": "Reed (中文（台灣）)_p8_part",
+  "done": false,
+  "text": "我想買一台洗衣機",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.45
+ },
+ {
+  "id": "Reed (中文（台灣）)_p9_full",
+  "done": true,
+  "text": "不管你們怎麼說，我就是要退錢",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.57
+ },
+ {
+  "id": "Reed (中文（台灣）)_p9_part",
+  "done": false,
+  "text": "不管你們怎麼說",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.2
+ },
+ {
+  "id": "Reed (中文（台灣）)_p10_full",
+  "done": true,
+  "text": "麻煩幫我寄到高雄市左營區，博愛二路十號",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 3.46
+ },
+ {
+  "id": "Reed (中文（台灣）)_p10_part",
+  "done": false,
+  "text": "麻煩幫我寄到高雄市左營區",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.23
+ },
+ {
+  "id": "Reed (中文（台灣）)_p11_full",
+  "done": true,
+  "text": "另外我還想問，停車場要不要收錢",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.99
+ },
+ {
+  "id": "Reed (中文（台灣）)_p11_part",
+  "done": false,
+  "text": "另外我還想問",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.1
+ },
+ {
+  "id": "Reed (中文（台灣）)_p12_full",
+  "done": true,
+  "text": "關於昨天那封簡訊，我看不太懂",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.99
+ },
+ {
+  "id": "Reed (中文（台灣）)_p12_part",
+  "done": false,
+  "text": "關於昨天那封簡訊",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.67
+ },
+ {
+  "id": "Reed (中文（台灣）)_p13_full",
+  "done": true,
+  "text": "我記得好像是，上個月底買的",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.32
+ },
+ {
+  "id": "Reed (中文（台灣）)_p13_part",
+  "done": false,
+  "text": "我記得好像是",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.01
+ },
+ {
+  "id": "Reed (中文（台灣）)_p14_full",
+  "done": true,
+  "text": "我們公司大概有，三十個人要報名",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.87
+ },
+ {
+  "id": "Reed (中文（台灣）)_p14_part",
+  "done": false,
+  "text": "我們公司大概有",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.19
+ },
+ {
+  "id": "Reed (中文（台灣）)_p15_full",
+  "done": true,
+  "text": "你可不可以幫我，查一下這個包裹到哪裡了",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 3.33
+ },
+ {
+  "id": "Reed (中文（台灣）)_p15_part",
+  "done": false,
+  "text": "你可不可以幫我",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.31
+ },
+ {
+  "id": "Reed (中文（台灣）)_p16_full",
+  "done": true,
+  "text": "只要不超過五百塊，我都可以接受",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.68
+ },
+ {
+  "id": "Reed (中文（台灣）)_p16_part",
+  "done": false,
+  "text": "只要不超過五百塊",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.41
+ },
+ {
+  "id": "Reed (中文（台灣）)_p17_full",
+  "done": true,
+  "text": "我打開盒子之後，發現裡面是空的",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.86
+ },
+ {
+  "id": "Reed (中文（台灣）)_p17_part",
+  "done": false,
+  "text": "我打開盒子之後",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.21
+ },
+ {
+  "id": "Reed (中文（台灣）)_p18_full",
+  "done": true,
+  "text": "其實我是想知道，有沒有學生優惠",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.73
+ },
+ {
+  "id": "Reed (中文（台灣）)_p18_part",
+  "done": false,
+  "text": "其實我是想知道",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.17
+ },
+ {
+  "id": "Reed (中文（台灣）)_p19_full",
+  "done": true,
+  "text": "比起上次那一款，這個有什麼不一樣",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 2.73
+ },
+ {
+  "id": "Reed (中文（台灣）)_p19_part",
+  "done": false,
+  "text": "比起上次那一款",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.31
+ },
+ {
+  "id": "Reed (中文（台灣）)_s0",
+  "done": true,
+  "text": "是的",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.35
+ },
+ {
+  "id": "Reed (中文（台灣）)_s1",
+  "done": true,
+  "text": "沒關係",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.6
+ },
+ {
+  "id": "Reed (中文（台灣）)_s2",
+  "done": true,
+  "text": "我要取消訂單",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.15
+ },
+ {
+  "id": "Reed (中文（台灣）)_s3",
+  "done": true,
+  "text": "謝謝你",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.6
+ },
+ {
+  "id": "Reed (中文（台灣）)_s4",
+  "done": true,
+  "text": "為什麼",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.55
+ },
+ {
+  "id": "Reed (中文（台灣）)_s5",
+  "done": true,
+  "text": "不是",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.34
+ },
+ {
+  "id": "Reed (中文（台灣）)_s6",
+  "done": true,
+  "text": "等一下",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.61
+ },
+ {
+  "id": "Reed (中文（台灣）)_s7",
+  "done": true,
+  "text": "可以刷卡嗎",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.95
+ },
+ {
+  "id": "Reed (中文（台灣）)_s8",
+  "done": true,
+  "text": "我忘記密碼了",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.87
+ },
+ {
+  "id": "Reed (中文（台灣）)_s9",
+  "done": true,
+  "text": "在哪裡",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.49
+ },
+ {
+  "id": "Reed (中文（台灣）)_s10",
+  "done": true,
+  "text": "我再想想看",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 1.01
+ },
+ {
+  "id": "Reed (中文（台灣）)_s11",
+  "done": true,
+  "text": "麻煩你了",
+  "voice": "Reed (中文（台灣）)",
+  "sec": 0.68
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p0_full",
+  "done": true,
+  "text": "我的手機是零九三六二二，八五一七四",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.87
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p0_part",
+  "done": false,
+  "text": "我的手機是零九三六二二",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.79
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p1_full",
+  "done": true,
+  "text": "我想要預約，下禮拜三的下午",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.43
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p1_part",
+  "done": false,
+  "text": "我想要預約",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.84
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p2_full",
+  "done": true,
+  "text": "上次來修冷氣的師傅，好像有東西忘記帶走",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 3.51
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p2_part",
+  "done": false,
+  "text": "上次來修冷氣的師傅",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.63
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p3_full",
+  "done": true,
+  "text": "要是颱風來的話，你們還會營業嗎",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.68
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p3_part",
+  "done": false,
+  "text": "要是颱風來的話",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.25
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p4_full",
+  "done": true,
+  "text": "由於我人在國外，所以沒辦法親自去辦",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 3.15
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p4_part",
+  "done": false,
+  "text": "由於我人在國外",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.09
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p5_full",
+  "done": true,
+  "text": "我要找一位，姓林的專員",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.24
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p5_part",
+  "done": false,
+  "text": "我要找一位",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.85
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p6_full",
+  "done": true,
+  "text": "因為我爸爸住院，這個月可能沒辦法繳費",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 3.09
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p6_part",
+  "done": false,
+  "text": "因為我爸爸住院",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.08
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p7_full",
+  "done": true,
+  "text": "我的會員編號是三九，六六二",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.55
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p7_part",
+  "done": false,
+  "text": "我的會員編號是三九",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.76
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p8_full",
+  "done": true,
+  "text": "我想買一台洗衣機，然後還要一台冰箱",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 3.21
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p8_part",
+  "done": false,
+  "text": "我想買一台洗衣機",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.45
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p9_full",
+  "done": true,
+  "text": "不管你們怎麼說，我就是要退錢",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.56
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p9_part",
+  "done": false,
+  "text": "不管你們怎麼說",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.19
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p10_full",
+  "done": true,
+  "text": "麻煩幫我寄到高雄市左營區，博愛二路十號",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 3.46
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p10_part",
+  "done": false,
+  "text": "麻煩幫我寄到高雄市左營區",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.23
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p11_full",
+  "done": true,
+  "text": "另外我還想問，停車場要不要收錢",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.99
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p11_part",
+  "done": false,
+  "text": "另外我還想問",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.1
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p12_full",
+  "done": true,
+  "text": "關於昨天那封簡訊，我看不太懂",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.99
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p12_part",
+  "done": false,
+  "text": "關於昨天那封簡訊",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.67
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p13_full",
+  "done": true,
+  "text": "我記得好像是，上個月底買的",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.32
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p13_part",
+  "done": false,
+  "text": "我記得好像是",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.01
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p14_full",
+  "done": true,
+  "text": "我們公司大概有，三十個人要報名",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.87
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p14_part",
+  "done": false,
+  "text": "我們公司大概有",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.2
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p15_full",
+  "done": true,
+  "text": "你可不可以幫我，查一下這個包裹到哪裡了",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 3.32
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p15_part",
+  "done": false,
+  "text": "你可不可以幫我",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.3
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p16_full",
+  "done": true,
+  "text": "只要不超過五百塊，我都可以接受",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.68
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p16_part",
+  "done": false,
+  "text": "只要不超過五百塊",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.4
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p17_full",
+  "done": true,
+  "text": "我打開盒子之後，發現裡面是空的",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.86
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p17_part",
+  "done": false,
+  "text": "我打開盒子之後",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.21
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p18_full",
+  "done": true,
+  "text": "其實我是想知道，有沒有學生優惠",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.73
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p18_part",
+  "done": false,
+  "text": "其實我是想知道",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.18
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p19_full",
+  "done": true,
+  "text": "比起上次那一款，這個有什麼不一樣",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 2.73
+ },
+ {
+  "id": "Shelley (中文（台灣）)_p19_part",
+  "done": false,
+  "text": "比起上次那一款",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.31
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s0",
+  "done": true,
+  "text": "是的",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.35
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s1",
+  "done": true,
+  "text": "沒關係",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.62
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s2",
+  "done": true,
+  "text": "我要取消訂單",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.15
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s3",
+  "done": true,
+  "text": "謝謝你",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.6
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s4",
+  "done": true,
+  "text": "為什麼",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.55
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s5",
+  "done": true,
+  "text": "不是",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.35
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s6",
+  "done": true,
+  "text": "等一下",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.61
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s7",
+  "done": true,
+  "text": "可以刷卡嗎",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.95
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s8",
+  "done": true,
+  "text": "我忘記密碼了",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.87
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s9",
+  "done": true,
+  "text": "在哪裡",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.48
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s10",
+  "done": true,
+  "text": "我再想想看",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 1.01
+ },
+ {
+  "id": "Shelley (中文（台灣）)_s11",
+  "done": true,
+  "text": "麻煩你了",
+  "voice": "Shelley (中文（台灣）)",
+  "sec": 0.68
+ }
+]

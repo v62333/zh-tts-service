@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>跟它說話</title>
+<style>:root{color-scheme:light dark;--b:#1769aa}body{font:16px/1.6 -apple-system,"PingFang TC",sans-serif;max-width:760px;margin:0 auto;padding:28px 20px 60px}h1{font-size:26px;margin:0 0 4px}p{margin:0 0 16px}
+button,input{box-sizing:border-box;font:inherit;padding:10px 16px;border:1px solid var(--b);border-radius:6px;background:none;color:inherit}button{cursor:pointer}button.p{background:var(--b);color:#fff}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #f90}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#t{flex:1 1 200px;min-width:0}#s{font-size:20px;font-weight:600;min-height:32px;margin-top:20px}#n{min-height:26px;opacity:.75}
+meter{width:100%;height:10px}ol{list-style:none;padding:0;margin:20px 0}li{margin:0 0 14px;padding-left:14px;border-left:3px solid #8886}li.b{border-color:var(--b)}li b{display:block;font-size:14px}li small{display:block;opacity:.75}li.cut span::after{content:"（被插話，停在這裡）";opacity:.75}</style>
+<h1>跟它說話</h1><p>全部在這台電腦上執行，聲音不會傳出去。戴耳機效果最好。</p>
+<div class="r"><button class="p" id="go">開始通話</button><button id="end" disabled>掛斷</button></div>
+<div id="s" role="status">還沒開始</div><div id="n"></div><meter id="m" max="0.3" value="0" aria-label="麥克風音量"></meter>
+<ol id="l" aria-live="polite"></ol>
+<form class="r" id="f"><input id="t" maxlength="200" aria-label="改用打字" placeholder="不方便說話時，可以打字" disabled><button id="x" disabled>送出</button></form>
+<script>
+const $=i=>document.getElementById(i),L={idle:"請說話",listen:"正在聽",think:"正在想",talk:"正在說"};let ws,mic,mc,oc,rid=-1,at=0,t0=0,base=0,src=new Set,wait=[],have=0,done=false,paused=false,tick,li={},last;
+const st=(v,n="")=>{$("s").textContent=L[v]||v;$("n").textContent=n},tx=o=>ws&&ws.readyState==1&&ws.send(JSON.stringify(o));
+function row(who,c){const e=document.createElement("li"),b=document.createElement("b"),s=document.createElement("span");e.className=c;b.textContent=who;e.append(b,s);$("l").append(e);e.scrollIntoView({block:"nearest"});return e}
+function note(e,t){const s=document.createElement("small");s.textContent=t;e.append(s)}
+function clear(){src.forEach(s=>{s.onended=null;try{s.stop()}catch{}});src.clear();wait=[];have=0;at=0;base=0;done=false;if(paused){paused=false;oc&&oc.resume()}}
+const played=()=>at?Math.max(0,Math.min(base,base-(at-oc.currentTime))):0;           // 真正播出去的秒數
+function put(f){const b=oc.createBuffer(1,f.length,24000);b.copyToChannel(f,0);const s=oc.createBufferSource();s.buffer=b;s.connect(oc.destination);if(at<oc.currentTime)at=oc.currentTime+.02;s.start(at);at+=b.duration;base+=b.duration;src.add(s);s.onended=()=>{src.delete(s);fin()}}
+function flush(){if(wait.length&&!at&&!paused)st("talk");wait.forEach(put);wait=[]}
+function fin(){if(done&&!src.size&&!wait.length){done=false;tx({type:"ended",id:rid,sec:base});at=0}}
+function onmsg(e){if(typeof e.data!="string"){const v=new DataView(e.data);if(v.getUint32(0,true)!=rid)return;let u=e.data.slice(4),i=new Int16Array(u),f=Float32Array.from(i,x=>x/32768);wait.push(f);have+=f.length/24000;if(at||have>=.3)flush();return}
+const q=JSON.parse(e.data);({status(){if(q.v=="listen"||!at)st(q.v,q.note)},
+heard(){$("n").textContent=q.wait>=2?`聽到「${q.text}」，好像還沒說完，再等一下`:q.wait>.5?`聽到「${q.text}」，不確定說完沒，等 ${q.wait} 秒`:`聽到「${q.text}」`},
+user(){clear();const o=li[last];if(o&&!o.b)o.u.remove();last=rid=q.id;const e=row("你","u");e.querySelector("span").textContent=q.text;li[rid]={u:e};st("think")},
+bot(){const o=li[q.id];if(!o)return;o.b??=row("助理","b");o.b.querySelector("span").textContent+=q.text},
+stats(){const o=li[q.id];if(o&&o.b)note(o.b,`你停下後 ${q.total} 秒開口：等你 ${q.wait||.22}、聽寫 ${q.asr}、判斷講完 ${q.judge}、想 ${q.llm}、出聲 ${q.tts}　講完機率 ${Math.round(q.content*100)}%`)},
+pause(){paused=true;oc.suspend();st("listen","先停一下，聽聽看你要說什麼")},resume(){paused=false;oc.resume();st("talk",q.note)},
+stop(){const o=li[q.id];if(o&&o.b&&(src.size||wait.length))o.b.classList.add("cut");clear();rid=-1},done(){done=true;flush();fin()},error(){st(q.fatal?"沒辦法開始":"出錯了",q.v);if(q.fatal)hang(1)}})[q.type]?.()}
+function hang(k){clearInterval(tick);if(oc)clear();mic&&mic.getTracks().forEach(t=>t.stop());mc&&mc.close();oc&&oc.close();const w=ws;ws=mic=mc=oc=null;w&&w.close();$("go").disabled=false;$("end").disabled=$("t").disabled=$("x").disabled=true;$("m").value=0;if(!k)st("已掛斷")}
+$("end").onclick=()=>hang();$("f").onsubmit=e=>{e.preventDefault();if($("t").value.trim())tx({type:"text",text:$("t").value});$("t").value=""};
+$("go").onclick=async()=>{$("go").disabled=true;st("連線中");try{mic=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true,autoGainControl:true}})}catch{hang(1);st("沒有麥克風權限","請在瀏覽器網址列允許使用麥克風，再按一次開始");return}
+li={};last=0;oc=new AudioContext();await oc.resume();mc=new AudioContext({sampleRate:16000});const code=`registerProcessor("m",class extends AudioWorkletProcessor{constructor(){super();this.b=new Int16Array(512);this.n=0}process(i){const c=i[0][0];if(c)for(const x of c){this.b[this.n++]=Math.max(-1,Math.min(1,x))*32767;if(this.n==512){this.port.postMessage(this.b.slice().buffer);this.n=0}}return true}})`;
+const url=URL.createObjectURL(new Blob([code],{type:"text/javascript"}));await mc.audioWorklet.addModule(url);const n=new AudioWorkletNode(mc,"m");
+ws=new WebSocket(`ws://${location.host}/ws`);ws.binaryType="arraybuffer";ws.onmessage=onmsg;const me=ws;ws.onclose=()=>{if(ws===me){hang(1);st("連線中斷","請確認服務還開著，再按一次開始")}};
+ws.onopen=()=>{$("end").disabled=$("t").disabled=$("x").disabled=false;let c=0;n.port.onmessage=e=>{if(ws&&ws.readyState==1)ws.send(e.data);if(c++%3==0){const a=new Int16Array(e.data);$("m").value=Math.sqrt(a.reduce((s,x)=>s+x*x,0)/512)/32768}};mc.createMediaStreamSource(mic).connect(n);tick=setInterval(()=>{if(at)tx({type:"played",id:rid,sec:played()})},100)}};
+</script></html>

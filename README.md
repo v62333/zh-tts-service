@@ -4,6 +4,8 @@
 
 全程在一台 Apple M4 / 24 GB 的 Mac 上完成，不連雲端。模型用公開的 [Qwen3-TTS 1.7B](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base)，不是自己訓練的；這個專案做的是**模型以外的部分**：文字前處理、量化、串流播放、發版把關與自動退回。
 
+**第二版可以直接用麥克風跟它對話**：判斷你講完沒、插話就停、聽寫、回答，同樣全部離線。見[第 4 節](#4-跟它對話第二版)。
+
 | | 改善前 | 改善後 |
 |---|---|---|
 | 做 1 秒聲音要多久 | 1.11～1.20 秒，跟不上播放 | **0.60～0.65 秒** |
@@ -16,11 +18,12 @@
 
 ## 執行
 
-需要 Apple 晶片的 Mac、[uv](https://docs.astral.sh/uv/) 與約 8 GB 硬碟空間。
+需要 Apple 晶片的 Mac、[uv](https://docs.astral.sh/uv/) 與約 13 GB 硬碟空間。
 
 ```bash
 ./setup.sh                          # 裝環境、下載模型、跑測試
-.venv-mlx/bin/python gateway.py     # 開 http://127.0.0.1:8770，打字就能聽
+.venv-mlx/bin/python gateway.py     # 第一版：開 http://127.0.0.1:8770，打字就能聽
+.venv-mlx/bin/python talk.py        # 第二版：開 http://127.0.0.1:8771，用麥克風對話（會自動啟動第一版）
 ```
 
 服務只綁本機，沒有登入機制，不要直接開到網路上。
@@ -131,7 +134,66 @@ flowchart LR
 
 秒數受請求多寡影響，看「影響幾個請求」比較準。正式版自己當掉時會自動重啟並補念同一句（實測約 16 秒，低耗電模式）。「10 個請求正常就轉正」的規則測試通過，但實機演練還沒成功：試過一次，當時筆電用電池又忙碌，新版接 2 個請求就因太慢而退回。
 
+## 4. 跟它對話（第二版）
+
+```mermaid
+flowchart LR
+  M[麥克風] --> V[有沒有人聲]
+  V -->|安靜 0.22 秒| W[聽寫]
+  W --> J{講完了嗎？}
+  J -->|還沒，再等| V
+  J -->|講完| L[對話模型]
+  L -->|一次一句| G[第一版語音服務]
+  G --> O[喇叭]
+  V -->|它在說話時你開口| X[先暫停，再分辨插話或附和]
+```
+
+聲音走第一版的入口，所以換語音模型時，守門員與自動退回一樣有效。
+
+**判斷講完沒：看內容，不只聽語氣。** 原本打算用現成的語氣模型 Smart Turn v3.2，實測在這批中文合成語音上接近亂猜。官方版與轉換版都測過，結果相同，不是轉檔造成的。改成讓對話模型看聽寫結果，猜**下一個標點比較像句號還是逗號**：像句號就接話，像逗號就等到 2 秒，不確定就等 0.7～1 秒（這時才參考語氣）。電話號碼另外數位數。
+
+門檻用調整組決定，之後沒有再改。驗收組是**新句子、新聲音**，看結果前已定稿（`talk_eval/test/text.sha256`）：
+
+| | 調整組（88 段） | **驗收組（104 段）** |
+|---|---|---|
+| 鑑別力（0.5＝亂猜，1＝全對）：語氣模型 | 0.55 | 0.59 |
+| 鑑別力：看內容 | 0.91 | **0.77** |
+| 話說一半就判定講完：只用語氣模型 | 59% | 62% |
+| 話說一半就判定講完：本作法 | 6% | **20%** |
+| 代價：已經講完，卻多等 1 秒以上 | 12% | 20% |
+
+驗收組掉分不少，以驗收組為準。部分錯誤來自聽寫聽錯字，也有「你可不可以幫我」這種單看文字像講完的句子。
+
+**判斷錯了還有補救**：它還沒出聲前你又開口，就取消回答，把兩段接起來重聽。實機測 6 句「說一半、停 0.9 秒、再說完」，6 句都沒有搶話。這有一部分是因為聽寫本身要花時間，還沒決定你就接著說了；停更久就沒有這層保護。
+
+**插話**：你一開口，喇叭約 0.15 秒內安靜，再分辨是附和還是插話。
+
+| 你出聲 | 它怎麼做 |
+|---|---|
+| 「嗯」「對」很短的一聲 | 停不到 0.4 秒就接著說 |
+| 「嗯嗯」「對對對」 | 聽寫確認是附和，接著說 |
+| 「不是」「等一下，我想問……」 | 停下來回答新問題，只記得你真的聽到的那部分 |
+| 敲桌子、環境噪音 | 不受影響 |
+
+**回應時間還沒正式驗收**：接電源但電腦忙碌時，停下到出聲約 2.1～2.9 秒。<!--PENDING-->乾淨環境的數字補量後更新。
+
+```bash
+.venv-mlx/bin/python tests/talk_check.py      # 假裝成一個人即時說話，測問答、停頓、附和、插話、雜音、斷線、當掉
+.venv-mlx/bin/python tests/browser_check.py   # 用真的 Chrome 走一遍
+.venv-mlx/bin/python talk_eval/make.py test "Reed (中文（台灣）)" "Shelley (中文（台灣）)" && .venv-mlx/bin/python talk_eval/score.py talk_eval/test && .venv-mlx/bin/python talk_eval/report.py talk_eval/test
+```
+
 ## 限制
+
+**對話（第二版）**
+
+- 測試聲音全是 macOS 合成語音，**還沒用真人測過**。真人語調不同，語氣模型可能比這裡好，整體成績也可能不同。
+- 喇叭外放時，它可能聽到自己的聲音而誤停。目前靠瀏覽器的回音消除，沒有測過外放，建議戴耳機。
+- 單獨一聲「停」常被聽錯而當成附和，請說「停下來」或按掛斷。
+- 對話模型只有 40 億參數又離線，**會說錯事實**（例如夜市名稱），也不能查訂單、天氣與時間。
+- 一次只能一個人通話，沒有接真的電話。
+
+**語音（第一版）**
 
 - 速度數字都是接電源量的。**低耗電模式會慢約一倍，播放會斷。**
 - 只在一台 Mac 上量測，一次處理一個請求，沒有量同時服務幾人。
@@ -139,7 +201,6 @@ flowchart LR
 - 上線後的念錯檢查要等聲音做完才知道，**至少會有一個請求已經播出去**；而且不檢查數字，數字只在第一關檢查。
 - 卷積層是模擬量化，只看品質，不代表速度。
 - 分段敏感度每段只跑一次，前 7 層以外的高低不宜下結論。
-- 沒有做：判斷對方講完沒、插話、語音辨識與電話串接。
 
 ## 檔案
 
@@ -149,8 +210,13 @@ flowchart LR
 | `engine.py`、`runner.py` | 載入、量化、串流生成 |
 | `gateway.py`、`worker.py`、`rollout.py`、`live.html` | 服務、分流、退回規則、操作頁 |
 | `gate.py`、`selfcheck.py`、`drill.py` | 守門員、誤擋測試、退回演練 |
-| `tests/` | `test_logic.py` 不需模型；`live_check.py` 測運行中的服務 |
+| `talk.py`、`talk.html`、`turn.py` | 對話主程式、操作頁、輪到誰說話的規則 |
+| `hear.py`、`brain.py` | 聽寫、對話模型與講完判斷，各自獨立行程 |
+| `talk_eval/` | 講完判斷的題目、分數與評分程式 |
+| `tests/` | `test_*.py` 不需模型；`live_check.py`、`talk_check.py`、`browser_check.py` 測運行中的服務 |
 | `score80.py`、`gate_asr.py`、`asr_worker.py` | 念對檢查 |
 | `experiments/`、`results/` | 量化實驗程式與所有原始數據 |
 
 `audio/final/ref.wav` 是用 Qwen3-TTS 內建聲音產生的範本，不是真人錄音。規格見 [SPEC.md](SPEC.md)。
+
+用到的公開模型：[Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base)、[Qwen3-4B](https://huggingface.co/mlx-community/Qwen3-4B-4bit)、[Whisper large-v3-turbo](https://huggingface.co/mlx-community/whisper-large-v3-turbo)、[Silero VAD](https://huggingface.co/mlx-community/silero-vad)、[Smart Turn v3](https://huggingface.co/mlx-community/smart-turn-v3)；推論引擎 [mlx-audio](https://github.com/Blaizzy/mlx-audio)、[mlx-lm](https://github.com/ml-explore/mlx-lm)。
