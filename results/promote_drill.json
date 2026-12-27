@@ -1,0 +1,93 @@
+[
+ {
+  "version": "v2-mixed",
+  "seconds": 120.8,
+  "sent": 23,
+  "canary_requests": 11,
+  "bad_requests": 1,
+  "bad_heard": 1,
+  "silent": 0,
+  "stable": "v2-mixed",
+  "canary": null,
+  "event": "✅ v2-mixed 轉為正式版：連續 10 個請求正常",
+  "rows": [
+   {
+    "status": "ok",
+    "first": 0.5044415418524295,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 1.3429878330789506,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5405255421064794,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5089706250000745,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.542015666840598,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5150167080573738,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5181795419193804,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5405032918788493,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.6230792501010001,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.6670236249919981,
+    "gaps": 0,
+    "err": 0,
+    "heard_by_user": true
+   },
+   {
+    "status": "ok",
+    "first": 0.5445175420027226,
+    "gaps": 0,
+    "err": null,
+    "heard_by_user": true
+   }
+  ]
+ }
+]
